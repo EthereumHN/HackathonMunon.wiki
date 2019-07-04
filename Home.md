@@ -29,5 +29,6 @@ Participants will be judged on these four criteria. During judging, every partic
 * **Design**: Did the team put thought into the user experience? How well designed is the interface? For a website, this might be about how beautiful the CSS or graphics are. For a hardware project, it might be more about how good the human-computer interaction is (e.g. is it easy to use or does it use a cool interface?).
 * **Innovation**: Is the hack interesting? Is it a fresh and cool idea?
 * **Completion**: Does the hack work? Did the team achieve everything they wanted?
+* **Team work**: Was the participant able to express his idea in a comprehensive way? Extra points for hacking as part of one or multiple teams!
 
 These criteria will guide participants but ultimately, everyone is free to make decisions based on their gut feeling of which projects are the most impressive and most deserving.
